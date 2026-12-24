@@ -20,9 +20,9 @@ jobs:
         shell: bash
         env:
           # renovate: datasource=github-release-attachments depName=cli/cli
-          GH_CLI_VERSION: v2.102.0
-          # renovate: datasource=github-release-attachments depName=cli/cli digestVersion=v2.102.0
-          GH_CLI_SUM_amd64: bb766f710eef8ede859c18578c72c327597cd4c8a85b06001b1f3843c6019386
+          GH_CLI_VERSION: v2.108.0
+          # renovate: datasource=github-release-attachments depName=cli/cli digestVersion=v2.108.0
+          GH_CLI_SUM_amd64: 09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e
         run: |
           mkdir -p /tmp/gh
           GH_VERSION=${GH_CLI_VERSION#v}
